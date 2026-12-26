@@ -1,0 +1,24 @@
+{
+  "name": "ECC.GPM190.Starter.Tests.Editor",
+  "rootNamespace": "ECC.GPM190.Starter.Tests.Editor",
+  "references": [
+    "ECC.GPM190.Starter.Runtime",
+    "ECC.GPM190.Starter.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

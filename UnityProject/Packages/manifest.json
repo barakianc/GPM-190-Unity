@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "com.ecc.gpm190.starter": "file:../../Packages/com.ecc.gpm190.starter",
+    "com.unity.test-framework": "1.4.6"
+  },
+  "testables": [
+    "com.ecc.gpm190.starter"
+  ]
+}
